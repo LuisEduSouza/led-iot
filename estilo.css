@@ -1,0 +1,16 @@
+.led {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    transition: background-color 0.3s;
+}
+
+#ligar:checked ~ .led {
+    background-color: yellow;
+}
+
+#desligar:checked ~ .led {
+    background-color: black;
+}
