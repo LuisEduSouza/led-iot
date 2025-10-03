@@ -9,7 +9,7 @@ clientWeb.connect({
     onSuccess: function(){
         alert(`Conectado com sucesso!`);
     },
-    onFalure: function(){
+    onFailure: function(){
         alert(`A conexão falhou!`);
     }
 })
@@ -27,6 +27,6 @@ function desligar(){
     document.getElementById("amarelo").classList.remove("amar");
 
     let msg = new Paho.MQTT.Message(``);
-    msg.destinationName = "lens661/led/on";
+    msg.destinationName = "lens661/led/off";
     clientWeb.send(msg);
 }
